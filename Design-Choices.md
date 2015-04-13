@@ -1,0 +1,5 @@
+The current approach in Dungeon utilizes "multiple inheritance" using ABCs in order to assign a certain characteristic to a world object. The 2 available ABCs at this point are IDrawable and InputProcessor. Camera implements InputProcessor in order to be able to respond to keyboard/mouse input while Level implements IDrawable in order to be rendered. A new object like Player could need to implement both IDrawable and InputProcessor if there's a need to both draw him on screen and provide the ability to move and perform actions. 
+
+An interesting article on when "multiple inheritance" is a valid approach in C++ can be found here https://isocpp.org/wiki/faq/multiple-inheritance while even Scott Meyers is a bit more lenient on using "multiple inheritance" http://www.artima.com/intv/abcs3.html. 
+
+Another alternative could be the "entity framework" which avoids "multiple inheritance" but it will be evaluated as we go with the project and once real issues arise with the current design. 
