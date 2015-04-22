@@ -11,3 +11,6 @@ Collision detection is also much more easier to manage as all you have to do is 
 * Movement per tile with animation while transitioning from one tile to another. Left-right Rotation per 90 degrees should also be provided.
 
 * Make use of existing particle engine for casting spells in way similar to Stonekeep. 
+* Ability to load .obj models. Also create .obj file for the cube.
+* Ability to load multiple shaders.
+* Load models from http://people.sc.fsu.edu/~jburkardt/data/obj/obj.html and experiment with superbible's code that has shaders for cell shading effect.
